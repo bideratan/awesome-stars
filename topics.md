@@ -73,9 +73,11 @@
 - [dsh-plugin](#dsh-plugin)
 - [education](#education)
 - [electron](#electron)
+- [embedded](#embedded)
 - [emulator](#emulator)
 - [es6](#es6)
 - [eslint](#eslint)
+- [esp32](#esp32)
 - [express](#express)
 - [facebook](#facebook)
 - [fastapi](#fastapi)
@@ -616,6 +618,10 @@
 - [responsively-org/responsively-app](https://github.com/responsively-org/responsively-app) - A modified web browser that helps in responsive web development. A web developer's must have dev-tool.
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
 
+## embedded 
+
+- [imzzdenis/sra](https://github.com/imzzdenis/sra) - Software-based Real-time Arranger
+
 ## emulator 
 
 - [mario-deluna/php-chip8](https://github.com/mario-deluna/php-chip8) - Yet another CHIP-8 emulator, but in PHP!
@@ -629,6 +635,10 @@
 ## eslint 
 
 - [Blazity/next-enterprise](https://github.com/Blazity/next-enterprise) - 💼 An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your deve
+
+## esp32 
+
+- [imzzdenis/sra](https://github.com/imzzdenis/sra) - Software-based Real-time Arranger
 
 ## express 
 
