@@ -52,6 +52,7 @@
 
 ## C 
 
+- [imzzdenis/sra](https://github.com/imzzdenis/sra) - Software-based Real-time Arranger
 - [bol-van/zapret](https://github.com/bol-van/zapret) - DPI bypass multi platform
 - [plugdata-team/plugdata](https://github.com/plugdata-team/plugdata) - Pure Data as a plugin, with a new GUI
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) - Mirror of https://git.ffmpeg.org/ffmpeg.git
