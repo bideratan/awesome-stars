@@ -1223,6 +1223,7 @@
 
 ## others 
 
+- [alxbouchard/voynich-research](https://github.com/alxbouchard/voynich-research) - Recherche reproductible sur le manuscrit Voynich : 17 phases, protocoles, code, rapports, résultats et limites. Aucun déchiffrement validé.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) - Tool for automatic PS5 executables porting to Linux and Windows
 - [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) - An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
