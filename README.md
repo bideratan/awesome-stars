@@ -428,8 +428,9 @@
 
 ## TypeScript 
 
+- [ekkx/notefall](https://github.com/ekkx/notefall) - Piano visualizer and MIDI video maker in the browser: 3D notes and keyboard, sampled Steinway D, virtual hands, MIDI editing, 4K export. Free, no watermark.
 - [qiao/openpiano](https://github.com/qiao/openpiano) - WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control
-- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+
+- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [theilgaz/mahfuz](https://github.com/theilgaz/mahfuz) - Your Quran companion
 - [clucraft/PriceGhost](https://github.com/clucraft/PriceGhost) - A self-hosted price tracking application that monitors product prices from any website.
