@@ -1115,6 +1115,7 @@
 
 ## music 
 
+- [Yujia-Yan/Transkun](https://github.com/Yujia-Yan/Transkun) - A simple yet effective Audio-to-Midi Automatic Piano Transcription system
 - [ekkx/notefall](https://github.com/ekkx/notefall) - Piano visualizer and MIDI video maker in the browser: 3D notes and keyboard, sampled Steinway D, virtual hands, MIDI editing, 4K export. Free, no watermark.
 - [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) - Mixxx is Free DJ software that gives you everything you need to perform live mixes.
 - [alda-lang/alda](https://github.com/alda-lang/alda) - A music programming language for musicians. :notes:
@@ -1463,6 +1464,7 @@
 
 ## pytorch 
 
+- [Yujia-Yan/Transkun](https://github.com/Yujia-Yan/Transkun) - A simple yet effective Audio-to-Midi Automatic Piano Transcription system
 - [bigscience-workshop/petals](https://github.com/bigscience-workshop/petals) - 🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
 
 ## qt 
