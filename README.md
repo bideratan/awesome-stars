@@ -361,6 +361,7 @@
 
 ## Rust 
 
+- [miskibin/synkopa](https://github.com/miskibin/synkopa) - open-source DAW with an FL Studio workflow. Patterns, Channel Rack, piano roll, vocal tuning, and a CLI that AI agents can drive.
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) - An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
